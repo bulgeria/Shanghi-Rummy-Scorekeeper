@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Shanghai Rummy Scorekeeper</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Shanghai" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Shanghai Rummy</h1>
+    <button id="newGameBtn" class="secondary-btn">New Game</button>
+  </header>
+
+  <!-- Setup Screen -->
+  <section id="setupScreen" class="card">
+    <h2>Add Players (2–8)</h2>
+    <div class="input-row">
+      <input type="text" id="playerNameInput" placeholder="Enter player name" maxlength="16" />
+      <button id="addPlayerBtn">Add</button>
+    </div>
+    <ul id="setupPlayerList"></ul>
+    <button id="startGameBtn" class="primary-btn" disabled>Start Game</button>
+  </section>
+
+  <!-- Active Game Screen -->
+  <main id="gameScreen" class="hidden">
+    <section class="round-banner card">
+      <div class="round-top">
+        <span id="roundLabel">Round 1 of 7</span>
+        <span id="dealerLabel">Dealer: —</span>
+      </div>
+      <h2 id="contractLabel">2 Sets</h2>
+    </section>
+
+    <section id="scoringSection" class="card">
+      <h3>Enter Round Points</h3>
+      <div id="playerInputs"></div>
+      <div class="action-row">
+        <button id="undoRoundBtn" class="secondary-btn hidden">Undo Last Round</button>
+        <button id="submitRoundBtn" class="primary-btn">Save Round</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Scoreboard</h3>
+      <div class="table-wrap">
+        <table id="scoreTable">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
