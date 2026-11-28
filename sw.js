@@ -1,5 +1,5 @@
 // JavaScript source code
-const CACHE_NAME = "shanghai-cache-v1";
+const CACHE_NAME = "shanghai-cache-v2";
 const ASSETS = [
   "./",
   "./index.html",
