@@ -144,7 +144,9 @@ function renderInputs() {
 
 submitRoundBtn.onclick = () => {
   const roundScores = state.players.map((_, idx) => {
-    const val = parseInt(document.getElementById(`score_${idx}`).value, 10);
+    const input = document.getElementById(`score_${idx}`);
+    const val = parseInt(input.value, 10);
+    input.value = "0";
     return isNaN(val) || val < 0 ? 0 : val;
   });
   state.rounds.push(roundScores);
